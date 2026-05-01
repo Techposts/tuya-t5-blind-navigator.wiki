@@ -6,6 +6,7 @@ AI-powered navigation aid for blind users on the [Tuya T5AI Dev Board](https://d
 
 ## Pages
 
+- **[Roadmap](Roadmap)** — 6-phase plan to $50 OrCam-class device
 - **[Flash a Prebuilt Release](Flash-Prebuilt)** — fastest way to try the device (no source build)
 - **[Architecture](Architecture)** — data flow, threading, state machine
 - **[Cloud Options](Cloud-Options)** — Tuya Cloud vs. local proxy vs. direct OpenAI

@@ -1,5 +1,6 @@
 **[Home](Home)**
 
+- [Roadmap](Roadmap)
 - [Flash a Prebuilt Release](Flash-Prebuilt)
 - [Architecture](Architecture)
 - [Cloud Options](Cloud-Options)
