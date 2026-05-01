@@ -1,5 +1,6 @@
 **[Home](Home)**
 
+- [Flash a Prebuilt Release](Flash-Prebuilt)
 - [Architecture](Architecture)
 - [Cloud Options](Cloud-Options)
 - [Hardware](Hardware)

@@ -6,6 +6,7 @@ AI-powered navigation aid for blind users on the [Tuya T5AI Dev Board](https://d
 
 ## Pages
 
+- **[Flash a Prebuilt Release](Flash-Prebuilt)** — fastest way to try the device (no source build)
 - **[Architecture](Architecture)** — data flow, threading, state machine
 - **[Cloud Options](Cloud-Options)** — Tuya Cloud vs. local proxy vs. direct OpenAI
 - **[Hardware](Hardware)** — T5 board pinout, GC2145 camera, ILI9488 display
