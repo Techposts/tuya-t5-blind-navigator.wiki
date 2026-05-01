@@ -7,6 +7,7 @@ AI-powered navigation aid for blind users on the [Tuya T5AI Dev Board](https://d
 ## Pages
 
 - **[Architecture](Architecture)** — data flow, threading, state machine
+- **[Cloud Options](Cloud-Options)** — Tuya Cloud vs. local proxy vs. direct OpenAI
 - **[Hardware](Hardware)** — T5 board pinout, GC2145 camera, ILI9488 display
 - **[Build and Flash](Build-and-Flash)** — toolchain setup, common gotchas
 - **[Proxy Setup](Proxy-Setup)** — Flask proxy install + systemd

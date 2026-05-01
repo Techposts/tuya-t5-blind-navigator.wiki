@@ -1,6 +1,7 @@
 **[Home](Home)**
 
 - [Architecture](Architecture)
+- [Cloud Options](Cloud-Options)
 - [Hardware](Hardware)
 - [Build and Flash](Build-and-Flash)
 - [Proxy Setup](Proxy-Setup)
