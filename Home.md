@@ -30,3 +30,19 @@ OpenAI vision (gpt-4o-mini), text response on screen, audio response
 via gpt-4o-mini-tts. What's planned next: mmWave + ToF + haptic for
 always-on obstacle detection, voice wake word, and an on-device fallback
 for offline scenarios.
+
+## TuyaOpen resources (official)
+
+| What | URL |
+|---|---|
+| TuyaOpen home | <https://tuyaopen.ai> |
+| Source code (GitHub) | <https://github.com/tuya/TuyaOpen> |
+| Documentation | <https://tuyaopen.ai/docs/about-tuyaopen> |
+| Quick-start | <https://tuyaopen.ai/docs/quick-start/enviroment-setup> |
+| `tos.py` CLI guide | <https://tuyaopen.ai/docs/tos-tools/tos-guide> |
+| **AI Agent Platform** | <https://tuyaopen.ai/docs/cloud/tuya-cloud/ai-agent/ai-agent-dev-platform> |
+| **T5AI Board overview** | <https://tuyaopen.ai/docs/hardware-specific/tuya-t5/t5-ai-board/overview-t5-ai-board> |
+| Pricing (free tier) | <https://tuyaopen.ai/pricing> |
+| Where to buy | <https://tuyaopen.ai/get-hardware> |
+| Discord | <https://discord.com/invite/yPPShSTttG> |
+| Issues | <https://github.com/tuya/TuyaOpen/issues> |
